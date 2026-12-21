@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tip_bg">#FDFBFC</color>
+    <color name="tip_field_bg">#EFE1E4</color>
+    <color name="tip_stroke">#7A4A55</color>
+    <color name="tip_text">#1D1A1B</color>
+    <color name="tip_track">#EBD6DA</color>
+    <color name="tip_thumb">#6D5E62</color>
+</resources>
